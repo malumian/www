@@ -11,12 +11,8 @@
     --page-block-padding: 0.5rem;
     --section-gap: 0.625rem;
 
-    --hero-align: start;
-    --hero-min-height: auto;
-    --hero-padding: 2.5rem 1.25rem 1.75rem;
+    --hero-padding: 2rem 1.25rem;
     --hero-title-size: 3rem;
-    --hero-title-line-height: 0.95;
-    --hero-text-size: 1rem;
 
     --project-grid-columns: 1fr;
     --project-grid-gap: var(--section-gap);
@@ -48,12 +44,8 @@
         --page-block-padding: 1.25rem;
         --section-gap: 1.25rem;
 
-        --hero-align: end;
-        --hero-min-height: 22.5rem;
-        --hero-padding: 3rem 2.5rem 2.25rem;
-        --hero-title-size: 4.5rem;
-        --hero-title-line-height: 0.92;
-        --hero-text-size: 1.0625rem;
+        --hero-padding: 2.5rem;
+        --hero-title-size: 4rem;
 
         --project-grid-columns: repeat(2, minmax(0, 1fr));
         --project-grid-gap: 1.25rem;
@@ -73,10 +65,8 @@
     :root {
         --section-gap: 1.5rem;
 
-        --hero-min-height: 24rem;
-        --hero-padding: 3.5rem;
-        --hero-title-size: 5.5rem;
-        --hero-text-size: 1.125rem;
+        --hero-padding: 3rem;
+        --hero-title-size: 4.5rem;
 
         --project-grid-gap: 1.5rem;
         --card-padding: 1.75rem;
@@ -136,25 +126,10 @@ a {
 }
 
 .hero {
-    display: grid;
-    min-height: var(--hero-min-height);
-    align-content: var(--hero-align);
     padding: var(--hero-padding);
     border: 1px solid var(--surface-border);
     color: var(--surface-foreground);
     background: var(--surface);
-}
-
-.eyebrow {
-    margin: 0 0 1.125rem;
-    color: var(--foreground);
-    font-size: 0.75rem;
-    font-weight: 700;
-    text-transform: uppercase;
-}
-
-.hero .eyebrow {
-    color: var(--surface-foreground);
 }
 
 h1,
@@ -165,18 +140,20 @@ p {
 }
 
 h1 {
-    max-width: 47.5rem;
-    margin-bottom: 1.125rem;
+    margin-bottom: 0;
     font-size: var(--hero-title-size);
-    line-height: var(--hero-title-line-height);
+    letter-spacing: -0.04em;
+    line-height: 1;
 }
 
-.hero__text {
-    max-width: 40rem;
-    margin-bottom: 0;
-    color: var(--surface-foreground);
-    font-size: var(--hero-text-size);
-    line-height: 1.55;
+.hero__label {
+    display: block;
+    margin-top: 1rem;
+    font-size: 0.75rem;
+    font-weight: 500;
+    letter-spacing: 0.14em;
+    line-height: 1.5;
+    text-transform: uppercase;
 }
 
 .projects {
