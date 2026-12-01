@@ -1,1 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512"><style>@media (prefers-color-scheme:dark){#background{fill:#000}#icon{fill:#fff}}</style><path id="background" fill="#fff" d="M0 0h512v512H0z"/><path id="icon" fill="#000" d="M186.625 162h32.125l37.125 124.5 37-124.5h28.375L269.5 344h-27.375zm-13 0h30.625L209 282v62h-35.375zm133.625 0H338v182h-35.25v-62z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512">
+  <rect width="512" height="512" rx="96" fill="#1762b6"/>
+  <path fill="#fff" transform="translate(-121 -117) scale(1.47)" d="M186.625 162h32.125l37.125 124.5 37-124.5h28.375L269.5 344h-27.375zm-13 0h30.625L209 282v62h-35.375zm133.625 0H338v182h-35.25v-62z"/>
+</svg>
