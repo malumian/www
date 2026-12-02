@@ -266,8 +266,20 @@ main {
 .site-footer {
   padding-block: 1.5rem;
   border-top: var(--border-subtle);
-  color: var(--color-text-secondary);
   font-size: var(--font-size-medium);
+}
+
+.site-footer a {
+  color: var(--color-text-base);
+  text-decoration: none;
+}
+
+.site-footer a:hover {
+  color: var(--color-primary-hover);
+}
+
+.site-footer a:active {
+  color: var(--color-primary-active);
 }
 
 @media (max-width: 48rem) {
